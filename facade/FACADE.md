@@ -3,7 +3,7 @@
 This folder is the original DECOLLAGE repository
 (https://github.com/qiminchen/DECOLLAGE, commit `c74f8a2`, MIT licence, `LICENSE` unchanged)
 with three additions: façade data in the original data layout, a few marked changes to the original
-code, and a `facade/` folder holding everything else. The original `README.md` still describes the
+code, and a `facade/` folder holding everything else. The original README, kept as `README_original.md`, describes the
 original method. The original 16 → 256 setting is used.
 
 ## Workflow
@@ -64,7 +64,9 @@ and `notebooks` all run fine on this Mac.
 
 ```
 decollage_compex2/
-├── LICENSE  README.md  teaser.svg  environment.yml    original, unchanged
+├── README.md                                          this project's README (folder map, pictures)
+├── docs/images/                                       the README pictures (facade/toolkit/make_readme_images.py)
+├── LICENSE  README_original.md  teaser.svg  environment.yml  original, unchanged (README renamed)
 ├── main.py *  modelAEPM.py *  modelAEP_GD.py  utils.py original (* = marked FACADE changes, below)
 ├── binvox_rw.py  binvox_rw_faster.py  cutils.pyx  setup.py
 ├── gui/                                               original, unchanged
